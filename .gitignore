@@ -221,3 +221,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Node / web app
+node_modules/
+.vite/
+test-results/
+playwright-report/
+
+# Imagery build workspace and outputs (large, rebuilt by scripts/)
+work/
+published/
