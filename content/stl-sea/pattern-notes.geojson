@@ -1,0 +1,285 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "Two rivers meet",
+    "body": "Just north of St. Louis the Missouri River joins the Mississippi. On clear days the muddier Missouri water runs alongside the Mississippi's for miles downstream."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -90.12,
+     38.82
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "The one-mile grid",
+    "body": "Field edges and back roads here follow the square-mile grid of the Public Land Survey, laid out in the 1800s. You will see it, more or less unbroken, most of the way to Montana."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -92.3,
+     39.62
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "Loess Hills",
+    "body": "The steep, finely ridged hills on the Iowa side of the Missouri River are wind-blown silt piled up at the end of the last ice age. Deposits this thick are found almost nowhere else but China."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -95.85,
+     41.62
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "Oxbow lakes",
+    "body": "Crescent-shaped lakes beside the Missouri River are old loops of the channel, cut off when the river shifted or was straightened."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -96.03,
+     41.53
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "Center-pivot circles",
+    "body": "Each green circle is a field watered by a sprinkler arm turning around a central well, usually about half a mile across. Nebraska irrigates more land than almost any other state, much of it from the Ogallala Aquifer."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.9,
+     41.95
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "Nebraska Sandhills",
+    "body": "Grass-covered sand dunes, the largest dune field in the Western Hemisphere. The small lakes sit in hollows where the water table reaches the surface."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -100.4,
+     42.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "Badlands",
+    "body": "Bare, layered buttes and gullies carved from soft clay and volcanic ash. The pale bands are millions of years of sediment, exposed by erosion."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -102.35,
+     43.78
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "Black Hills",
+    "body": "An isolated dome of ancient rock rising out of the plains. The dark color is ponderosa pine forest, which gave the hills their name."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -103.6,
+     43.95
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "Strip coal mines",
+    "body": "The long pale scars in the grassland are open-pit coal mines. The Powder River Basin produces more coal than any other region in the United States."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.25,
+     43.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "Bighorn Mountains",
+    "body": "A range rising thousands of feet straight out of the plains. Near Cloud Peak, its highest point, look for bowl-shaped cirques and lakes carved by glaciers."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -107.15,
+     44.42
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "Bighorn Basin",
+    "body": "A dry basin ringed by mountains. The green strips are irrigated fields following the Bighorn and Shoshone Rivers through tan badlands."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -108.35,
+     44.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "Beartooth Plateau",
+    "body": "A high, nearly flat granite tableland above the treeline, scattered with lakes. Granite Peak, Montana's highest point, rises from its edge."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -109.6,
+     45.12
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "Missouri River headwaters",
+    "body": "The Jefferson, Madison and Gallatin Rivers join here to form the Missouri, the same river you crossed leaving St. Louis."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.5,
+     45.93
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "Berkeley Pit",
+    "body": "A former open-pit copper mine about a mile long at Butte, now slowly filling with acidic, metal-laden water."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.5,
+     46.02
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "Roadless forest",
+    "body": "Ridge after forested ridge: Idaho's Selway-Bitterroot and Clearwater country is one of the largest roadless areas in the lower 48."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -115.0,
+     46.42
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "The Palouse",
+    "body": "Rolling hills of wind-blown silt farmed for wheat. Plowing follows the curves of the hills, making swirling, dune-like patterns."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -117.2,
+     46.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "Channeled Scablands",
+    "body": "Braided dry channels, dry waterfalls and bare basalt scoured by enormous floods from glacial Lake Missoula, roughly 15,000 to 18,000 years ago."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.6,
+     47.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "Columbia Basin circles",
+    "body": "Water from the Columbia River, lifted at Grand Coulee Dam, irrigates more than half a million acres of desert. The dense circles around Moses Lake are its fields."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -119.3,
+     47.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "Checkerboard forest",
+    "body": "Square-mile blocks of logged and uncut forest alternate here, a pattern left by railroad land grants that gave away every other section."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -121.25,
+     47.32
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "Mount Rainier",
+    "body": "An ice-covered volcano and the most heavily glaciated peak in the lower 48."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -121.76,
+     46.85
+    ]
+   }
+  }
+ ]
+}
