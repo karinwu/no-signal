@@ -1,6 +1,6 @@
 # No-Signal
 
-An offline map for looking down from a plane window: terrain, water, and land patterns along a flight, with no roads or street names.
+An offline map for looking down from a plane: terrain, water, and land patterns along a flight, with no roads or street names.
 
 ## Route
 
