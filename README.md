@@ -7,7 +7,7 @@ Phase 1 covers one route, St. Louis (STL) to Seattle (SEA). Vocabulary is in [GL
 ## How it works
 
 - **Web app (PWA)**: Vite + TypeScript + MapLibre GL JS. A service worker caches the app itself.
-- **No backend.** Map data is static files: one PMTiles archive per Strip Map Corridor, a shared Overview archive, and GeoJSON Labels and Pattern Notes.
+- **No backend logic.** One Cloudflare Worker serves the app and the map data. Map data is static files: one PMTiles archive per Strip Map Corridor, a shared Overview archive, and GeoJSON Labels and Pattern Notes.
 - **Saving** copies the archives into IndexedDB in ~4 MB range requests, resumes after interruptions, checks every tile arrived, and only then marks the Strip Map Saved. A tile shared by two Strip Maps is stored once.
 - **Offline viewing** reads tiles from IndexedDB through a custom MapLibre protocol.
 
@@ -49,10 +49,28 @@ npm run lint       # type check
 npm run test:e2e   # end to end in Chromium: save, go offline, Simulated Flight (needs published/ data)
 ```
 
-## Deploying (not done yet)
+## Deploying
 
-- App: Cloudflare Workers static assets (`dist/`).
-- Data: upload `published/` to an R2 bucket. The bucket needs a CORS rule allowing `GET`/`HEAD` with the `Range` header and exposing `ETag`. Build the app with `VITE_DATA_URL` set to the bucket's public URL.
+Everything runs on Cloudflare's free tier, from one Worker:
+
+- The app's built files (`dist/`) are the Worker's static assets.
+- Map data lives in the R2 bucket `no-signal-data`, which the Worker serves at `/data/*` with byte-range support ([worker/index.ts](worker/index.ts)). Same origin as the app, so no CORS setup and no rate-limited r2.dev URL.
+
+One-time setup:
+
+```sh
+npx wrangler login
+npx wrangler r2 bucket create no-signal-data
+```
+
+Then, whenever map data or the app changes:
+
+```sh
+npm run data:upload   # uploads published/ to R2
+npm run deploy        # builds and deploys the Worker
+```
+
+To try the production setup locally: `npm run build && npm run data:upload -- --local && npx wrangler dev`, then `E2E_BASE_URL=http://localhost:8787 npm run test:e2e`.
 
 ## Data credits
 
