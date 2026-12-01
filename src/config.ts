@@ -1,4 +1,7 @@
-/** Where published Strip Map data lives: the same origin in development, R2 in production. */
+/**
+ * Where published Strip Map data lives. Always /data on the app's own origin: Vite serves published/
+ * there in development, and in production the Worker (worker/index.ts) serves it from R2.
+ */
 export const DATA_URL = (import.meta.env.VITE_DATA_URL as string | undefined)?.replace(/\/$/, '') ?? '/data';
 
 /** The Overview pack, shared by every Strip Map. */

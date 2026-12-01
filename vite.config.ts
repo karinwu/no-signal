@@ -5,7 +5,7 @@ import { VitePWA } from 'vite-plugin-pwa';
 
 /**
  * Serves published/ (built by scripts/) at /data during development and preview, with byte-range
- * support, standing in for the R2 bucket used in production.
+ * support, as the Worker does from R2 in production.
  */
 function serveData(): Plugin {
   const handler = sirv(resolve('published'), { dev: true, etag: true });

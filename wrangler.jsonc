@@ -1,0 +1,15 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "no-signal",
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    // Map data never comes from the static files: send /data/* straight to the Worker.
+    "run_worker_first": ["/data/*"]
+  },
+  "r2_buckets": [{ "binding": "DATA", "bucket_name": "no-signal-data" }],
+  "observability": { "enabled": true }
+}

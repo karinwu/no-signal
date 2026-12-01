@@ -231,3 +231,6 @@ playwright-report/
 # Imagery build workspace and outputs (large, rebuilt by scripts/)
 work/
 published/
+
+# Cloudflare local state
+.wrangler/
