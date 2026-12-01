@@ -1,6 +1,6 @@
 # No-Signal
 
-Offline maps for looking down from a plane. No roads, no street names: just terrain, water and the patterns people make on the land, along your flight. Save a map on the ground, then open it in airplane mode.
+Offline maps for looking down from a plane window. No roads, no street names: just terrain, water and the patterns people make on the land, along your flight. Save a map on the ground, then open it in airplane mode.
 
 Phase 1 covers one route, St. Louis (STL) to Seattle (SEA). Vocabulary is in [GLOSSARY.md](GLOSSARY.md), decisions in [docs/adr/](docs/adr/).
 
@@ -71,6 +71,8 @@ npm run deploy        # builds and deploys the Worker
 ```
 
 To try the production setup locally: `npm run build && npm run data:upload -- --local && npx wrangler dev`, then `E2E_BASE_URL=http://localhost:8787 npm run test:e2e`.
+
+The site is live at https://no-signal.karin-wu.workers.dev
 
 ## Data credits
 
