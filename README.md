@@ -1,6 +1,6 @@
 # No-Signal
 
-Offline maps for looking down from a plane window. No roads, no street names: just terrain, water and the patterns people make on the land, along your flight. Save a map on the ground, then open it in airplane mode.
+Offline maps for nature wonders. No roads, no street names: just terrain, water and the patterns people make on the land, along your flight. Save a map on the ground, then open it in airplane mode.
 
 Phase 1 covers one route, St. Louis (STL) to Seattle (SEA). Vocabulary is in [GLOSSARY.md](GLOSSARY.md), decisions in [docs/adr/](docs/adr/).
 
